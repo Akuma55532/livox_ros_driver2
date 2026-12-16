@@ -86,6 +86,10 @@ source /opt/ros/jazzy/setup.sh
 ./build.sh jazzy
 ```
 
+```
+echo 'export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib' >> ~/.bashrc
+```
+
 ### 2.4 Run Livox ROS Driver 2:
 
 #### For ROS:
