@@ -12,8 +12,6 @@ fi
 source /opt/ros/humble/setup.bash
 source "$HOME/ws_livox/install/setup.bash"
 export LD_LIBRARY_PATH="/usr/local/lib:${LD_LIBRARY_PATH:-}"
-export ROS_DOMAIN_ID="${ROS_DOMAIN_ID:-0}"
-export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
 
 # launch 和它启动的驱动继承同一 CPU 亲和性；另一个终端里的节点由其自身设置决定。
 exec taskset -c 4-7 ros2 launch livox_ros_driver2 msg_MID360s_launch.py "$@"
